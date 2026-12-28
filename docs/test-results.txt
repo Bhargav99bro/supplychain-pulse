@@ -1,0 +1,29 @@
+test_category_filter_nonempty (test_analytics.AnalyticsTests.test_category_filter_nonempty) ... ok
+test_date_window (test_analytics.AnalyticsTests.test_date_window) ... ok
+test_demand_balance (test_analytics.AnalyticsTests.test_demand_balance) ... ok
+test_drill_supplier (test_analytics.AnalyticsTests.test_drill_supplier) ... ok
+test_empty_cross_filter (test_analytics.AnalyticsTests.test_empty_cross_filter) ... ok
+test_expected_counts (test_analytics.AnalyticsTests.test_expected_counts) ... ok
+test_financial_and_daily_balances (test_analytics.AnalyticsTests.test_financial_and_daily_balances) ... ok
+test_fk_integrity (test_analytics.AnalyticsTests.test_fk_integrity) ... ok
+test_future_orders_excluded (test_analytics.AnalyticsTests.test_future_orders_excluded) ... ok
+test_invalid_filter_values (test_analytics.AnalyticsTests.test_invalid_filter_values) ... ok
+test_months_reconcile (test_analytics.AnalyticsTests.test_months_reconcile) ... ok
+test_no_future_receipts (test_analytics.AnalyticsTests.test_no_future_receipts) ... ok
+test_otif_independent_python (test_analytics.AnalyticsTests.test_otif_independent_python) ... ok
+test_product_drill_reconciles (test_analytics.AnalyticsTests.test_product_drill_reconciles) ... ok
+test_product_filter (test_analytics.AnalyticsTests.test_product_filter) ... ok
+test_repeatability (test_analytics.AnalyticsTests.test_repeatability) ... ok
+test_snapshot_risk_matches (test_analytics.AnalyticsTests.test_snapshot_risk_matches) ... ok
+test_supplier_reconciles (test_analytics.AnalyticsTests.test_supplier_reconciles) ... ok
+test_404 (test_analytics.HttpTests.test_404) ... ok
+test_catalog_api (test_analytics.HttpTests.test_catalog_api) ... ok
+test_dashboard_api (test_analytics.HttpTests.test_dashboard_api) ... ok
+test_invalid_api_filter (test_analytics.HttpTests.test_invalid_api_filter) ... ok
+test_main_served (test_analytics.HttpTests.test_main_served) ... ok
+test_static_assets (test_analytics.HttpTests.test_static_assets) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 6.526s
+
+OK

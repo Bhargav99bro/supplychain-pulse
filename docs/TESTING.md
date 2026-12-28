@@ -1,0 +1,11 @@
+# Verification record
+- Deterministic generator built default data (seed 240519, 180 days).
+- Python unittest: 24 tests, 0 failures.
+- Verified real HTTP requests in-process against loopback-bound ThreadingHTTPServer: main HTML, JS/CSS, catalog and dashboard JSON, invalid filter (400), private file request (404).
+- Independent Python calculation exactly reconciled SQL OTIF numerator and denominator.
+- Product/supplier/month aggregate checks and seeded repeatability passed.
+- JavaScript syntax check: node --check web/app.js passed.
+- Excel workbook reopened via openpyxl; 10 sheets, 1,019 raw purchase orders, 5,760 raw inventory records, KPI value matched SQL reports.
+- All six SQL data-quality checks returned zero errors.
+- Twenty repeated unfiltered dashboard computations: median 28.64 ms, maximum 77.74 ms in the build environment; no production throughput claim.
+- No working installed headless Chromium in build environment: browser visual rendering, screenshots and actual Windows execution were not claimed. The responsive CSS is authored but requires owner review.
